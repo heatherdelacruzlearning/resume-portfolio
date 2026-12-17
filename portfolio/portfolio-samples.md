@@ -17,7 +17,7 @@ A visual reference designed to make three foundational instructional design fram
 
 The infographic connects each framework to a practical design question and demonstrates how the models can work together when designing and evaluating learning.
 
-<img src="{{ '/assets/portfolio/instructional-design-frameworks.webp' | relative_url }}" alt="Instructional Design Made Simple infographic explaining ADDIE, Bloom's Taxonomy, and Kirkpatrick's Model." style="display:block; width:100%; max-width:850px; margin:1.5rem auto; border-radius:12px;">
+<img src="{{ '/assets/portfolio/instructional-design-frameworks2.webp' | relative_url }}" alt="Instructional Design Made Simple infographic explaining ADDIE, Bloom's Taxonomy, and Kirkpatrick's Model." style="display:block; width:100%; max-width:850px; margin:1.5rem auto; border-radius:12px;">
 
 ---
 
