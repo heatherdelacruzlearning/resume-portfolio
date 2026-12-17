@@ -1,45 +1,48 @@
 # Portfolio Samples
 
-This page highlights the kinds of portfolio assets and supporting materials commonly used in learning design and LMS initiatives.
+This page features selected examples of my learning design, eLearning, visual communication, and multimedia work.
+---
+
+## Featured Work Samples
+
+A selection of learning design and multimedia work demonstrating instructional design, visual communication, eLearning development, and emerging learning technology.
 
 ---
 
-## Sample Learning Assets
+## Instructional Design Made Simple
 
-### eLearning Modules
-- Scenario-based learning modules
-- Interactive lessons and branching content
-- Certification and learning path modules
-- Skill practice and decision simulations
+**Visual Learning Resource | Instructional Design**
 
-### Video & Multimedia
-- Product walkthrough videos
-- Step-by-step software tutorials
-- Captioned instructional content
-- Audio-enhanced learning resources
+A visual reference designed to make three foundational instructional design frameworks easier to understand and apply: ADDIE, Bloom’s Taxonomy, and Kirkpatrick’s Model.
 
-### Job Aids & Performance Support
-- Quick reference guides
-- Workflow support documentation
-- Process checklists
-- Role-specific help materials
+The infographic connects each framework to a practical design question and demonstrates how the models can work together when designing and evaluating learning.
+
+<img
+  src="{{ '/assets/portfolio/instructional-design-frameworks.webp' | relative_url }}"
+  alt="Instructional Design Made Simple infographic explaining ADDIE, Bloom's Taxonomy, and Kirkpatrick's Model."
+  style="display:block; width:100%; max-width:850px; margin:1.5rem auto; border-radius:12px;"
+>
 
 ---
 
-## Example Project Artifacts
+## Don't Be Afraid of AI, Be Curious
 
-### Healthcare Learning Program Assets
-- Client onboarding modules
-- Certification and continuing education materials
-- Workflow training resources
-- Product enablement support content
+**Multimedia Learning & Thought Leadership | AI in Learning**
 
-### LMS Administration Assets
-- Course publishing and maintenance documentation
-- Learner enrollment workflows
-- Reporting and analytics support materials
-- User support and troubleshooting guides
+A short video created to put AI anxiety into perspective and explore how instructional designers and eLearning developers can approach emerging technology with curiosity rather than fear.
 
+The video combines scripting, AI-assisted development, narration, visual storytelling, and multimedia production to communicate a professional point of view on the evolving role of AI in learning.
+
+<video
+  controls
+  preload="metadata"
+  style="display:block; width:100%; max-width:850px; margin:1.5rem auto; border-radius:12px;"
+>
+  <source
+    src="{{ '/assets/portfolio/dont-fear-ai-be-curious-web.mp4' | relative_url }}"
+    type="video/mp4">
+  Your browser does not support embedded video.
+</video>
 ---
 
 ## Request Detailed Samples
