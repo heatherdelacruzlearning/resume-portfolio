@@ -10,7 +10,7 @@ Kansas City Metropolitan Area | [LinkedIn](https://linkedin.com/in/heather-delac
 
 Senior Learning Experience Designer and eLearning Developer with **15+ years of experience** creating and supporting digital learning solutions. I specialize in:
 
-- **Learning Experience Design & eLearning** - Articulate Rise 360, Storyline 360, Adobe Captivate
+- **Learning Experience Design & eLearning** - Articulate Rise 360, Storyline 360, Adobe Captivate, Instructional Design, ADDIE, Bloom’s Taxonomy, Kirkpatrick’s Model, Scenario-Based Learning, Storyboarding, Assessment Design, Microlearning, Certification Programs, Learning Paths
 - **LMS Administration & Learning Technology** - Skilljar, Docebo, myLearningPointe, and more
 - **Multimedia & Instructional Video** - Adobe Premiere Pro, screen recording, captions
 - **Project & Stakeholder Management** - Planning, execution, team leadership
