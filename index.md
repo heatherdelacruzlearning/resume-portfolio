@@ -6,10 +6,13 @@ title: Home
   <p class="eyebrow">Learning Experience Designer | eLearning Developer | LMS Administrator</p>
   <h1>Heather DelaCruz</h1>
   <p class="lead">I design digital learning experiences that help people learn complex technology, adopt new workflows, and perform with confidence.</p>
-  <div class="cta-row">
-    <a class="button primary" href="{{ '/portfolio/projects.html' | relative_url }}">View Projects</a>
-    <a class="button secondary" href="{{ '/contact/' | relative_url }}">Contact Me</a>
-  </div>
+  
+<div class="cta-row">
+  <a class="button primary" href="{{ '/portfolio/projects.html' | relative_url }}">View Projects</a>
+  <a class="button secondary" href="{{ '/resume/Heather_DelaCruz_Resume.pdf' | relative_url }}" download>Download Resume</a>
+  <a class="button secondary" href="{{ '/contact/' | relative_url }}">Contact Me</a>
+</div>
+
 </div>
 
 <section class="section intro">
