@@ -45,6 +45,49 @@ title: Home
   </div>
 </section>
 
+
+<section class="section">
+  <div class="section-header">
+    <p class="eyebrow">Learning Effectiveness &amp; Business Impact</p>
+    <h2>Delivering measurable learning outcomes</h2>
+  </div>
+
+  <p>My approach to learning experience design emphasizes training efficiency, learner engagement, performance improvement, and measurable business outcomes.</p>
+
+  <div class="grid two">
+
+    <article class="card">
+      <h2>75%</h2>
+      <h3>Reduction in Training Time</h3>
+
+      <p><strong>Before: 8 hours</strong></p>
+      <div style="background:#9ca3af; height:22px; border-radius:4px;"></div>
+
+      <p style="margin-top:12px;"><strong>After: 2 hours</strong></p>
+      <div style="background:#287c78; height:22px; width:25%; border-radius:4px;"></div>
+
+      <p style="margin-top:16px;">Six hours saved in the measured training process.</p>
+    </article>
+
+    <article class="card">
+      <h2>+15 Percentage Points</h2>
+      <h3>Increase in eLearning Completion</h3>
+
+      <p><strong>Before: 33%</strong></p>
+      <div style="background:#9ca3af; height:22px; width:33%; border-radius:4px;"></div>
+
+      <p style="margin-top:12px;"><strong>After: 48%</strong></p>
+      <div style="background:#287c78; height:22px; width:48%; border-radius:4px;"></div>
+
+      <p style="margin-top:16px;">Improved learner participation and course completion.</p>
+    </article>
+
+  </div>
+
+  <p><small>Reported outcomes from collaborative enterprise client education initiatives.</small></p>
+
+</section>
+
 <div class="grid two">
   <section class="section">
     <div class="section-header">
