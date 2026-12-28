@@ -73,7 +73,7 @@ title: Home
     </article>
 
     <article class="card">
-    <h2 style="font-size:36px; color:#287c78; margin:0 0 8px; line-height:1.2;">+15 pp</h2>
+    <h2 style="font-size:36px; color:#287c78; margin:0 0 8px; line-height:1.2;">+15 Percentage Points</h2>
       <h3>Increase in eLearning Completion</h3>
 
       <p><strong>Before: 33%</strong></p>
